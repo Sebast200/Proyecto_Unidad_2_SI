@@ -2,8 +2,8 @@
 
 if( isset( $_POST[ 'btnSign' ] ) ) {
 	// Get input
-	$message = trim( $_POST[ 'mtxMessage' ] );
-	$name    = trim( $_POST[ 'txtName' ] );
+	$message = htmlspecialchars( trim( $_POST[ 'mtxMessage' ] ) );
+	$name    = htmlspecialchars( trim( $_POST[ 'txtName' ] ) );
 
 	// Sanitize message input
 	$message = stripslashes( $message );
